@@ -1,0 +1,23 @@
+{
+  "name": "dallas-property-scraper",
+  "version": "1.0.0",
+  "description": "Dallas County property assessment and clerk record scraper",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "tsx main.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "@supabase/supabase-js": "^2.38.4",
+    "puppeteer": "^21.5.2",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.2",
+    "@types/node": "^20.9.0",
+    "tsx": "^4.6.2"
+  }
+}
